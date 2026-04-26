@@ -1,0 +1,13 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 1
+names: ['Cup']
+
+roboflow:
+  workspace: marias-workspace-7jjz8
+  project: cup-detection-rbvsg
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/marias-workspace-7jjz8/cup-detection-rbvsg/dataset/1

@@ -1,0 +1,13 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 2
+names: ['Cup', 'Flowers']
+
+roboflow:
+  workspace: marias-workspace-7jjz8
+  project: marias-workspace-7jjz8
+  version: dataset
+  license: Private
+  url: https://app.roboflow.com/marias-workspace-7jjz8/marias-workspace-7jjz8/dataset
